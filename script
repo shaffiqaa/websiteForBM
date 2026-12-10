@@ -1,0 +1,29 @@
+function translateText() {
+
+    let input =
+    document.getElementById("inputText").value;
+
+    const dictionary = {
+
+        "demo": "tidak",
+
+        "kawe": "saya",
+
+        "mung": "awak",
+
+        "makan dok": "sudah makan?",
+
+        "ore": "orang"
+    };
+
+    let output = dictionary[input.toLowerCase()];
+
+    if(output){
+        document.getElementById("outputText").innerHTML =
+        output;
+    }
+    else{
+        document.getElementById("outputText").innerHTML =
+        "Translation not found";
+    }
+}

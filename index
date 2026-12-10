@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gema-Lokal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Gema-Lokal</h1>
+        <p>Smart Malaysian Dialect Translation App</p>
+    </header>
+
+    <section>
+        <h2>Translate Malaysian Dialects</h2>
+
+        <textarea id="inputText"
+        placeholder="Enter dialect text here"></textarea>
+
+        <button onclick="translateText()">
+            Translate
+        </button>
+
+        <h3>Translation:</h3>
+
+        <p id="outputText"></p>
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
