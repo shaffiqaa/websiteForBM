@@ -1,0 +1,41 @@
+document.querySelector(".hero button")
+.addEventListener("click", function() {
+
+    alert(
+        "Welcome to Gema-Lokal! Explore Malaysian culture and dialects."
+    );
+
+});
+
+function translateText(){
+
+    let input =
+        document.getElementById("textInput").value;
+
+    document.getElementById("output")
+        .innerHTML =
+        "Translated Result: " + input;
+}
+
+function translateText() {
+
+    let input =
+        document.getElementById("textInput").value
+        .toLowerCase();
+
+    let translations = {
+
+        "demo mano" : "Where are you going?",
+        "kawe" : "I",
+        "mung" : "You",
+        "lagu mano" : "How is it?",
+        "bakpo" : "Why?"
+    };
+
+    let result =
+        translations[input] ||
+        "Translation unavailable";
+
+    document.getElementById("output").innerHTML =
+        result;
+}
