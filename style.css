@@ -1,0 +1,642 @@
+
+/* =================================
+   1. GENERAL SETTINGS
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F4F7FC;
+    color: #26364A;
+    line-height: 1.6;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+a {
+    text-decoration: none;
+}
+
+button {
+    cursor: pointer;
+}
+
+
+/* =================================
+   2. NAVIGATION BAR
+================================= */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    padding: 18px 8%;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #2563EB;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: #334155;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #2563EB;
+}
+
+.menu-button {
+    display: none;
+    font-size: 25px;
+    border: none;
+    background: none;
+    color: #2563EB;
+}
+
+.theme-button {
+    border: none;
+    background: #EFF6FF;
+    padding: 10px;
+    border-radius: 50%;
+    font-size: 18px;
+}
+
+
+/* =================================
+   3. HERO SECTION
+================================= */
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 60px 8%;
+    gap: 40px;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.welcome-text {
+    color: #2563EB;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.hero h1 span {
+    color: #2563EB;
+}
+
+.hero h2 {
+    color: #64748B;
+    margin-bottom: 20px;
+}
+
+.hero-description {
+    margin-bottom: 30px;
+    font-size: 17px;
+}
+
+.profile-image {
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 8px solid white;
+    box-shadow: 0 5px 25px rgba(37,99,235,0.15);
+}
+
+.primary-button,
+.secondary-button {
+    display: inline-block;
+    padding: 12px 22px;
+    border-radius: 8px;
+    margin: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.primary-button {
+    background-color: #2563EB;
+    color: white;
+    border: none;
+}
+
+.primary-button:hover {
+    background-color: #1D4ED8;
+    transform: translateY(-3px);
+}
+
+.secondary-button {
+    border: 2px solid #2563EB;
+    color: #2563EB;
+}
+
+.secondary-button:hover {
+    background-color: #2563EB;
+    color: white;
+}
+
+
+/* =================================
+   4. GENERAL SECTIONS
+================================= */
+
+.section {
+    padding: 80px 8%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading p {
+    color: #2563EB;
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+.section-heading h2 {
+    font-size: 35px;
+    margin-top: 8px;
+}
+
+
+/* =================================
+   5. ABOUT ME
+================================= */
+
+#about {
+    background-color: white;
+}
+
+.about-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    max-width: 950px;
+    margin: auto;
+}
+
+.about-image {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.about-text {
+    max-width: 550px;
+}
+
+.about-text h3 {
+    font-size: 25px;
+    color: #2563EB;
+    margin-bottom: 15px;
+}
+
+.about-text p {
+    margin-bottom: 15px;
+    color: #64748B;
+}
+
+
+/* =================================
+   6. EDUCATION
+================================= */
+
+#education {
+    background-color: #EFF6FF;
+}
+
+.education-container {
+    display: flex;
+    justify-content: center;
+}
+
+.education-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    max-width: 650px;
+    width: 100%;
+    border-left: 5px solid #2563EB;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.education-card h3 {
+    color: #2563EB;
+    margin-bottom: 10px;
+}
+
+.education-card h4 {
+    margin-bottom: 10px;
+}
+
+.education-card p {
+    color: #64748B;
+}
+
+.education-card span {
+    display: inline-block;
+    margin-top: 15px;
+    color: #2563EB;
+    font-weight: bold;
+}
+
+
+/* =================================
+   7. SKILLS
+================================= */
+
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.skill-card {
+    background-color: white;
+    width: 210px;
+    padding: 30px 20px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    transition: transform 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-8px);
+}
+
+.skill-icon {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.skill-card h3 {
+    color: #2563EB;
+    margin-bottom: 8px;
+}
+
+.skill-card p {
+    color: #64748B;
+    font-size: 14px;
+}
+
+
+/* =================================
+   8. PROJECTS
+================================= */
+
+#projects {
+    background-color: #EFF6FF;
+}
+
+.projects-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.project-card {
+    background-color: white;
+    width: 280px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    transition: transform 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+}
+
+.project-icon {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.project-card h3 {
+    color: #2563EB;
+    margin-bottom: 12px;
+}
+
+.project-card p {
+    color: #64748B;
+    margin-bottom: 20px;
+}
+
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.project-tags span {
+    background-color: #DBEAFE;
+    color: #1D4ED8;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+
+/* =================================
+   9. CONTACT
+================================= */
+
+#contact {
+    background-color: white;
+    text-align: center;
+}
+
+.contact-description {
+    margin-bottom: 30px;
+    color: #64748B;
+}
+
+#contactForm {
+    max-width: 500px;
+    margin: auto;
+    text-align: left;
+}
+
+#contactForm label {
+    display: block;
+    margin-top: 18px;
+    font-weight: bold;
+}
+
+#contactForm input,
+#contactForm textarea {
+    width: 100%;
+    padding: 14px;
+    margin-top: 8px;
+    border: 1px solid #CBD5E1;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+#contactForm textarea {
+    height: 130px;
+    resize: vertical;
+}
+
+#contactForm button {
+    margin-top: 20px;
+}
+
+#formMessage {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.social-links {
+    margin-top: 35px;
+}
+
+.social-links a {
+    color: #2563EB;
+    font-weight: bold;
+}
+
+
+/* =================================
+   10. BACK TO TOP
+================================= */
+
+.top-button {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background-color: #2563EB;
+    color: white;
+    border: none;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    font-size: 22px;
+    display: none;
+    z-index: 999;
+}
+
+.top-button.show {
+    display: block;
+}
+
+
+/* =================================
+   11. FOOTER
+================================= */
+
+footer {
+    background-color: #1E293B;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+
+/* =================================
+   12. DARK MODE
+================================= */
+
+body.dark-mode {
+    background-color: #111827;
+    color: #F8FAFC;
+}
+
+.dark-mode .navbar,
+.dark-mode #about,
+.dark-mode #contact {
+    background-color: #1E293B;
+}
+
+.dark-mode .nav-links a {
+    color: #F8FAFC;
+}
+
+.dark-mode .hero h2,
+.dark-mode .about-text p,
+.dark-mode .contact-description {
+    color: #CBD5E1;
+}
+
+.dark-mode #education,
+.dark-mode #projects {
+    background-color: #0F172A;
+}
+
+.dark-mode .education-card,
+.dark-mode .skill-card,
+.dark-mode .project-card {
+    background-color: #1E293B;
+    color: #F8FAFC;
+}
+
+.dark-mode .skill-card p,
+.dark-mode .project-card p,
+.dark-mode .education-card p {
+    color: #CBD5E1;
+}
+
+.dark-mode #contactForm input,
+.dark-mode #contactForm textarea {
+    background-color: #0F172A;
+    color: white;
+    border-color: #475569;
+}
+
+.dark-mode .theme-button {
+    background-color: #334155;
+}
+
+
+/* =================================
+   13. RESPONSIVE DESIGN
+================================= */
+
+@media screen and (max-width: 900px) {
+
+    .navbar {
+        padding: 18px 4%;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .profile-image {
+        width: 220px;
+        height: 220px;
+    }
+
+}
+
+@media screen and (max-width: 768px) {
+
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    .menu-button {
+        display: block;
+        order: 2;
+    }
+
+    .theme-button {
+        order: 3;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        text-align: center;
+        padding: 20px 0;
+        order: 4;
+    }
+
+    .nav-links.show-menu {
+        display: flex;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 60px 5%;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .about-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .section {
+        padding: 60px 5%;
+    }
+
+    .skills-container,
+    .projects-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .skill-card,
+    .project-card {
+        width: 100%;
+        max-width: 350px;
+    }
+
+}
+
+@media screen and (max-width: 480px) {
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .hero h2 {
+        font-size: 20px;
+    }
+
+    .profile-image {
+        width: 190px;
+        height: 190px;
+    }
+
+    .section-heading h2 {
+        font-size: 28px;
+    }
+
+    .primary-button,
+    .secondary-button {
+        display: block;
+        margin: 10px auto;
+        width: fit-content;
+    }
+
+}
