@@ -1,0 +1,366 @@
+/* RESET */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* COLORS */
+
+:root{
+
+    --gold:#D9AD58;
+    --navy:#173F6B;
+    --teal:#28AAAA;
+    --grey:#D7DCE4;
+    --white:#FFFFFF;
+
+}
+
+/* PAGE */
+
+html,
+body{
+
+    width:100%;
+    min-height:100%;
+
+    font-family:Arial, sans-serif;
+
+    background:#D9AD58;
+
+}
+
+/* MAIN CONTAINER */
+
+.container{
+
+    width:100vw;
+    min-height:100vh;
+
+    padding:20px;
+
+    background-color:#D9AD58;
+
+    /* Songket-inspired pattern */
+
+    background-image:
+
+    linear-gradient(
+        45deg,
+        rgba(255,255,255,0.05) 25%,
+        transparent 25%,
+        transparent 75%,
+        rgba(255,255,255,0.05) 75%
+    ),
+
+    linear-gradient(
+        -45deg,
+        rgba(0,0,0,0.03) 25%,
+        transparent 25%,
+        transparent 75%,
+        rgba(0,0,0,0.03) 75%
+    );
+
+    background-size:50px 50px;
+}
+
+/* HEADER */
+
+.header{
+
+    background:var(--navy);
+
+    border-radius:10px;
+
+    overflow:hidden;
+
+    box-shadow:
+    0 8px 20px rgba(0,0,0,0.18);
+}
+
+/* TOP TEAL BAR */
+
+.top-bar{
+
+    height:32px;
+
+    background:linear-gradient(
+        to right,
+        #28AAAA,
+        #38D3D3,
+        #28AAAA
+    );
+}
+
+/* HEADER CONTENT */
+
+.header-content{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:35px;
+
+    padding:25px;
+}
+
+/* LOGO */
+
+.logo-circle{
+
+    width:165px;
+    height:165px;
+
+    border-radius:50%;
+
+    background:var(--grey);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:24px;
+
+    box-shadow:
+    0 5px 15px rgba(0,0,0,0.25);
+}
+
+/* DESCRIPTION */
+
+.description{
+
+    flex:1;
+
+    color:white;
+}
+
+.description h2{
+
+    font-size:42px;
+
+    margin-bottom:25px;
+}
+
+.description p{
+
+    font-size:24px;
+
+    line-height:1.8;
+}
+
+/* MIDDLE SECTION */
+
+.middle{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:12px;
+
+    margin-top:12px;
+}
+
+/* SOCIAL PANEL */
+
+.social-panel{
+
+    background:var(--navy);
+
+    border-radius:10px;
+
+    min-height:330px;
+
+    display:grid;
+    grid-template-columns:1fr 1fr;
+
+    justify-items:center;
+    align-items:center;
+
+    gap:30px;
+
+    padding:40px;
+
+    box-shadow:
+    0 8px 20px rgba(0,0,0,0.18);
+}
+
+/* SOCIAL ICON CIRCLES */
+
+.social-circle{
+
+    width:90px;
+    height:90px;
+
+    border-radius:50%;
+
+    background:var(--grey);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:28px;
+    font-weight:bold;
+
+    color:var(--navy);
+
+    box-shadow:
+    0 4px 12px rgba(0,0,0,0.25);
+
+    transition:0.3s;
+}
+
+.social-circle:hover{
+
+    transform:scale(1.08);
+}
+
+/* BUTTON PANEL */
+
+.button-panel{
+
+    background:var(--navy);
+
+    border-radius:10px;
+
+    display:flex;
+    flex-direction:column;
+
+    justify-content:center;
+    align-items:center;
+
+    gap:40px;
+
+    box-shadow:
+    0 8px 20px rgba(0,0,0,0.18);
+}
+
+/* BUTTONS */
+
+.button-panel button{
+
+    width:320px;
+    height:70px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:linear-gradient(
+        to bottom,
+        #38D3D3,
+        #28AAAA
+    );
+
+    font-size:22px;
+
+    cursor:pointer;
+
+    transition:all 0.3s ease;
+
+    box-shadow:
+    0 4px 12px rgba(0,0,0,0.25);
+}
+
+.button-panel button:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:
+    0 10px 20px rgba(0,0,0,0.30);
+}
+
+/* HASIL KERJA */
+
+.project-panel{
+
+    margin-top:12px;
+
+    min-height:350px;
+
+    background:var(--navy);
+
+    border-radius:10px;
+
+    padding:20px;
+
+    color:white;
+
+    box-shadow:
+    0 8px 20px rgba(0,0,0,0.18);
+}
+
+/* TITLE */
+
+.project-panel h1{
+
+    font-size:28px;
+
+    margin-bottom:40px;
+}
+
+/* WEBSITE PREVIEW */
+
+.preview-box{
+
+    width:850px;
+
+    max-width:100%;
+
+    height:180px;
+
+    margin:auto;
+
+    background:#F5F5F5;
+
+    border:8px solid #222;
+
+    border-radius:10px;
+
+    color:black;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:24px;
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,0.35);
+}
+
+/* RESPONSIVE */
+
+@media (max-width:900px){
+
+    .header-content{
+
+        flex-direction:column;
+
+        text-align:center;
+    }
+
+    .middle{
+
+        grid-template-columns:1fr;
+    }
+
+    .description h2{
+
+        font-size:32px;
+    }
+
+    .description p{
+
+        font-size:18px;
+    }
+
+    .button-panel button{
+
+        width:260px;
+    }
+}
