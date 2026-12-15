@@ -12,97 +12,74 @@
 }
 
 body{
-
     background:var(--gold);
-
     font-family:Arial, sans-serif;
 }
 
 .container{
-
     width:100%;
     min-height:100vh;
-
     padding:20px;
 }
 
 /* HEADER */
 
 .header{
-
     background:var(--navy);
-
     border-radius:10px;
-
     overflow:hidden;
 }
 
 .top-bar{
-
     height:30px;
-
     background:var(--teal);
 }
 
 .header-content{
-
     display:flex;
-
-    gap:30px;
-
-    padding:25px;
-
     align-items:center;
+    gap:30px;
+    padding:25px;
 }
 
 .logo-circle{
-
-    width:170px;
-    height:170px;
+    width:160px;
+    height:160px;
 
     border-radius:50%;
 
-    background:#D7DCE4;
-
     overflow:hidden;
+
+    background:var(--grey);
 }
 
 .logo-circle img{
-
     width:100%;
     height:100%;
-
     object-fit:cover;
 }
 
 .description{
-
     flex:1;
-
     color:white;
 }
 
 .description h2{
-
     margin-bottom:15px;
-
     font-size:36px;
 }
 
 .description p{
-
     font-size:20px;
-
     line-height:1.6;
 }
 
 /* MIDDLE */
 
 .middle{
-
     display:grid;
 
-    grid-template-columns:1fr 1fr;
+    grid-template-columns:70% 30%;
 
     gap:12px;
 
@@ -112,24 +89,16 @@ body{
 /* TITLES */
 
 .section-title{
-
     color:white;
-
-    margin-bottom:30px;
-
-    font-size:24px;
+    margin-bottom:25px;
 }
 
-/* LEFT PANEL */
+/* LEFT */
 
 .social-panel{
-
     background:var(--navy);
-
-    padding:30px;
+    padding:25px;
 }
-
-/* EXACTLY LIKE SKETCH */
 
 .member-grid{
 
@@ -137,95 +106,98 @@ body{
 
     grid-template-columns:1fr 1fr;
 
-    gap:40px 50px;
+    gap:50px 40px;
 }
+
+/* MEMBER */
 
 .member{
 
-    text-align:center;
+    display:flex;
 
-    color:white;
+    align-items:center;
+
+    gap:15px;
 }
 
 .member img{
 
-    width:100px;
-    height:100px;
+    width:90px;
+    height:90px;
 
     border-radius:50%;
 
     object-fit:cover;
 
     background:var(--grey);
+
+    flex-shrink:0;
 }
 
-.member h3{
-
-    margin-top:15px;
-
-    font-size:16px;
-
-    font-weight:normal;
+.member-info{
+    color:white;
 }
 
-.member p{
-
-    font-size:13px;
-
-    margin-top:4px;
+.member-info h3{
+    font-size:14px;
+    margin-bottom:5px;
 }
+
+.member-info p{
+    font-size:12px;
+    margin-bottom:3px;
+}
+
+/* PDF */
 
 .pdf-btn{
 
     display:inline-block;
 
-    margin-top:12px;
+    margin-top:10px;
 
-    width:90px;
+    padding:8px 25px;
 
-    padding:10px 0;
-
-    background:#28AAAA;
+    background:var(--teal);
 
     color:black;
 
-    text-decoration:none;
-
     border-radius:30px;
 
-    font-size:18px;
+    text-decoration:none;
 
+    font-size:16px;
 }
 
-/* RIGHT PANEL */
+/* RIGHT */
 
 .button-panel{
 
     background:var(--navy);
 
-    padding:30px;
+    padding:25px;
 
     display:flex;
-
     flex-direction:column;
-
-    align-items:center;
 }
 
 .button-panel button{
 
-    width:280px;
-    height:65px;
+    width:100%;
+
+    max-width:250px;
+
+    margin:25px auto;
+
+    height:60px;
 
     border:none;
 
-    border-radius:50px;
+    border-radius:40px;
 
     background:var(--teal);
 
     font-size:18px;
-
-    margin:25px 0;
 
     cursor:pointer;
 }
@@ -234,9 +206,9 @@ body{
 
 .project-panel{
 
-    background:var(--navy);
-
     margin-top:12px;
+
+    background:var(--navy);
 
     padding:20px;
 
@@ -251,16 +223,16 @@ body{
 
     max-width:100%;
 
-    height:220px;
-
-    background:white;
+    height:230px;
 
     margin-left:auto;
     margin-right:auto;
 
-    overflow:hidden;
+    background:white;
 
     border-radius:10px;
+
+    overflow:hidden;
 }
 
 .preview-box img{
