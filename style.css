@@ -137,7 +137,7 @@ body{
 
     grid-template-columns:1fr 1fr;
 
-    gap:60px 70px;
+    gap:40px 50px;
 }
 
 .member{
@@ -149,8 +149,8 @@ body{
 
 .member img{
 
-    width:160px;
-    height:160px;
+    width:100px;
+    height:100px;
 
     border-radius:50%;
 
@@ -177,15 +177,13 @@ body{
 
 .pdf-btn{
 
-        display:block;
+    display:inline-block;
 
-    width:100%;
+    margin-top:12px;
 
-    max-width:180px;
+    width:90px;
 
-    margin:18px auto 0 auto;
-
-    padding:12px 0;
+    padding:10px 0;
 
     background:#28AAAA;
 
@@ -193,11 +191,9 @@ body{
 
     text-decoration:none;
 
-    border-radius:40px;
+    border-radius:30px;
 
-    font-size:24px;
-
-    text-align:center;
+    font-size:18px;
 
 }
 
