@@ -115,12 +115,9 @@ body{
 
     display:grid;
 
-    grid-template-columns:repeat(
-        auto-fit,
-        minmax(250px,1fr)
-        );
+    grid-template-columns:1fr 1fr;
 
-    gap:40px;
+    gap:50px 40px;
 }
 
 /* MEMBER */
@@ -132,14 +129,13 @@ body{
     align-items:center;
 
     gap:15px;
-    flex-wrap:wrap;
 }
 
 .member img{
 
-    width:clamp(70px, 10vw, 100px);
+    width:90px;
 
-    height:clamp(70px, 10vw, 100px);
+    height:90px;
 
     border-radius:50%;
 
@@ -252,15 +248,24 @@ body{
     object-fit:cover;
 }
 
-/* MOBILE */
+/* TABLET */
 
-@media(max-width:900px){
+@media (max-width:1024px){
 
     .middle{
-        grid-template-columns:1fr;
+        grid-template-columns:65% 35%;
     }
 
     .member-grid{
+        grid-template-columns:1fr;
+    }
+}
+
+/* PHONE PORTRAIT */
+
+@media (max-width:768px){
+
+    .middle{
         grid-template-columns:1fr;
     }
 
@@ -268,49 +273,30 @@ body{
         flex-direction:column;
         text-align:center;
     }
-}
-/* PHONE PORTRAIT */
 
-@media (max-width:768px){
-
-    *middle{
-        grid-template-colu*ns:1fr;
+    .member{
+        justify-content:center;
     }
+}
 
-    .header-content*
+/* SMALL PHONE */
+
+@media (max-width:480px){
+
+    .member{
+
         flex-direction:column;
+
         text-align:center;
     }
 
-    .description h2{
-        font-size:28px;
+    .member-info{
+
+        text-align:center;
     }
 
-    .description p{
-        font-size:16px;
-    }
-}
+    .pdf-btn{
 
-/* PHONE LANDSCAPE */
-
-@media (max-width:900*x)
-and (orientation:landscape){
-
- *  .middle{
-        grid-template-c*lumns:1fr 1fr;
-    }
-
-    .member-grid{
-        grid-template-columns:1fr 1fr;
-    }
-}
-
-/* VERY LARGE MONITORS */
-
-@media (min-width:1800px){
-
-   *.container{
-        max-width:1800*x;
-        margin:auto;
+        width:120px;
     }
 }
