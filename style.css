@@ -20,6 +20,16 @@ body{
     width:100%;
     min-height:100vh;
     padding:20px;
+
+    background:
+    linear-gradient(
+        rgba(217,173,88,0.92),
+        rgba(217,173,88,0.92)
+    ),
+    url("batik-pattern.png");
+
+    background-repeat:repeat;
+    background-size:250px;
 }
 
 /* HEADER */
