@@ -362,3 +362,40 @@ body{
 
     object-fit:cover;
 }
+
+/* SECTION TITLES */
+
+.section-title{
+
+    color:white;
+
+    font-size:24px;
+
+    font-weight:normal;
+
+    grid-column:1 / span 2;
+
+    margin-bottom:10px;
+}
+
+/* PROJECT HEADER */
+
+.project-heading{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    margin-bottom:40px;
+}
+
+.system-title{
+
+    font-size:28px;
+
+    font-weight:normal;
+
+    color:white;
+}
