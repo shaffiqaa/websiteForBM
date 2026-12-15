@@ -216,19 +216,16 @@ body{
 /* SOCIAL */
 
 .social-panel{
+    background-color:var(--navy);
 
-    min-height:330px;
+    padding:25px;
 
-    display:grid;
+    border-radius:10px;
 
-    grid-template-columns:1fr 1fr;
-
-    justify-items:center;
-    align-items:center;
-
-    gap:30px;
-
-    padding:40px;
+    box-shadow:
+    0 8px 20px rgba(0,0,0,0.18);
+}
+    
 }
 
 .social-circle{
@@ -398,4 +395,80 @@ body{
     font-weight:normal;
 
     color:white;
+}
+
+.member-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(4,1fr);
+
+    gap:25px;
+
+    margin-top:20px;
+}
+
+.member-card{
+
+    background:#F7F5EE;
+
+    border-radius:20px;
+
+    padding:25px;
+
+    text-align:center;
+
+    box-shadow:
+    0 5px 15px rgba(0,0,0,0.15);
+}
+
+.member-card img{
+
+    width:140px;
+    height:140px;
+
+    object-fit:cover;
+
+    border-radius:50%;
+
+    border:4px solid #D7DCE4;
+
+    margin-bottom:20px;
+}
+
+.member-card h3{
+
+    color:#2F385F;
+
+    font-size:18px;
+
+    line-height:1.4;
+
+    margin-bottom:10px;
+}
+
+.member-card p{
+
+    color:#888;
+
+    margin-bottom:25px;
+}
+.member-card button{
+
+    width:100%;
+
+    height:45px;
+
+    border:none;
+
+    border-radius:30px;
+
+    background:#2F385F;
+
+    color:white;
+
+    cursor:pointer;
+
+    font-size:16px;
 }
