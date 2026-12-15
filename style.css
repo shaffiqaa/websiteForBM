@@ -19,7 +19,7 @@ body{
 .container{
     width:100%;
     min-height:100vh;
-    padding:20px;
+    padding:clamp(10px, 2vw, 20px);
 
     background:
     linear-gradient(
@@ -48,8 +48,9 @@ body{
 .header-content{
     display:flex;
     align-items:center;
-    gap:30px;
-    padding:25px;
+    gap:clamp(15px, 3vw, 35px);
+    padding:clamp(15px, 3vw, 25px);
+    flex-wrap:wrap;
 }
 
 .logo-circle{
@@ -89,7 +90,7 @@ body{
 .middle{
     display:grid;
 
-    grid-template-columns:70% 30%;
+    grid-template-columns:minmax(350px, 70%) minmax(250px, 30%);
 
     gap:12px;
 
@@ -114,9 +115,12 @@ body{
 
     display:grid;
 
-    grid-template-columns:1fr 1fr;
+    grid-template-columns:repeat(
+        auto-fit,
+        minmax(250px,1fr)
+        );
 
-    gap:50px 40px;
+    gap:40px;
 }
 
 /* MEMBER */
@@ -128,18 +132,18 @@ body{
     align-items:center;
 
     gap:15px;
+    flex-wrap:wrap;
 }
 
 .member img{
 
-    width:90px;
-    height:90px;
+    width:clamp(70px, 10vw, 100px);
+
+    height:clamp(70px, 10vw, 100px);
 
     border-radius:50%;
 
     object-fit:cover;
-
-    background:var(--grey);
 
     flex-shrink:0;
 }
@@ -193,11 +197,7 @@ body{
 
 .button-panel button{
 
-    width:100%;
-
-    max-width:250px;
-
-    margin:25px auto;
+    width:min(280px,100%);
 
     height:60px;
 
@@ -210,6 +210,8 @@ body{
     font-size:18px;
 
     cursor:pointer;
+
+    margin:20px auto;
 }
 
 /* PROJECT */
@@ -227,22 +229,19 @@ body{
 
 .preview-box{
 
-    margin-top:20px;
+    width:100%;
 
-    width:700px;
+    max-width:900px;
 
-    max-width:100%;
+    aspect-ratio:16/9;
 
-    height:230px;
+    margin:auto;
 
-    margin-left:auto;
-    margin-right:auto;
-
-    background:white;
+    overflow:hidden;
 
     border-radius:10px;
 
-    overflow:hidden;
+    background:white;
 }
 
 .preview-box img{
@@ -268,5 +267,50 @@ body{
     .header-content{
         flex-direction:column;
         text-align:center;
+    }
+}
+/* PHONE PORTRAIT */
+
+@media (max-width:768px){
+
+    *middle{
+        grid-template-colu*ns:1fr;
+    }
+
+    .header-content*
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .description h2{
+        font-size:28px;
+    }
+
+    .description p{
+        font-size:16px;
+    }
+}
+
+/* PHONE LANDSCAPE */
+
+@media (max-width:900*x)
+and (orientation:landscape){
+
+ *  .middle{
+        grid-template-c*lumns:1fr 1fr;
+    }
+
+    .member-grid{
+        grid-template-columns:1fr 1fr;
+    }
+}
+
+/* VERY LARGE MONITORS */
+
+@media (min-width:1800px){
+
+   *.container{
+        max-width:1800*x;
+        margin:auto;
     }
 }
